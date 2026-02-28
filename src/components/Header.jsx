@@ -2,8 +2,12 @@ import React from 'react'
 
 const Header = () => {
   return (
-    <header className='card'>
-         <h1> 💰 LedgerFlow - Personal Finance Manager </h1>
+    <header>
+      <div className="main-header">
+        <div>L</div>
+        <h1>LedgerFlow</h1>
+      </div>
+      <p className="subtitle">Personal Finance Manager</p>
     </header>
   )
 }
